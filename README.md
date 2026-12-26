@@ -17,9 +17,9 @@ Missed workouts are never moved to another day. Weight increases are only ever s
 
 ## Put it on an iPhone
 
-The app has to be served from an `https://` address (see *Hosting*). Then, in Safari:
+In Safari on the phone:
 
-1. Open the address.
+1. Open <https://carldingfelder.github.io/twenty/>.
 2. Tap Share, then **Add to Home Screen**.
 3. Always open it from that icon. Safari and the Home Screen app keep separate data.
 
@@ -59,6 +59,8 @@ Deleting the app from the Home Screen, or clearing Safari's website data, delete
 Volume counts both dumbbells and both sides.
 
 ## Hosting
+
+Every push to `main` publishes the app to GitHub Pages (`.github/workflows/pages.yml`).
 
 `python3 build.py` puts a release in `dist/`. Any static HTTPS host can serve that folder. The build stamps a version from the file contents, and installed copies offer to reload when it changes.
 
