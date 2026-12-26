@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>Demonstration figures</title>
+<style>body{font:11px system-ui;display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:4px}div{border:1px solid #ddd}svg{width:49%}.fig{stroke:#111;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}.body{stroke-width:8}.far{stroke:#aaa}.head{fill:#111}.floor{stroke:#ccc}.pads{stroke:#888;stroke-width:6}.pad{fill:#999}.leg{stroke:#bbb;stroke-width:3}.wt{stroke:#06c;stroke-width:4}.disc{fill:#06c}.band{stroke:#d40;stroke-width:2.5;fill:none}</style>
+<!-- Developer aid: every exercise at its start and finish position. -->
+<script type="module">import {BUILT_IN} from '../js/exercises.js';import * as F from '../js/figure.js';
+matchMedia;for(const e of BUILT_IN){const d=document.createElement('div');d.innerHTML=F.animated(e)+F.thumb(e)+'<br>'+e.name;document.body.append(d)}
+const ids=new Set(BUILT_IN.map(e=>e.id));for(const e of BUILT_IN)for(const a of e.alts)if(!ids.has(a))document.title+=' BAD '+e.id+'>'+a;</script>
